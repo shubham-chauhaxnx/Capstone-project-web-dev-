@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie - Food Delivery App</title>
+  <link rel="stylesheet" href="capstone.css">
+</head>
+<body>
+
+  <!-- Skip link for accessibility -->
+  <a href="#main" class="skip">Skip to main content</a>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1 class="logo">Foodie</h1>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#restaurants">Restaurants</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#app">App</a></li>
+      </ul>
+    </nav>
+
+    <div class="buttons">
+      <a href="#app" class="btn-outline">Login</a>
+      <a href="#app" class="btn">Sign Up</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Delicious food, delivered to you</h2>
+        <p>Order from your favorite restaurants and get your meal delivered fast, fresh, and hot. Discover the best food in your city with Foodie!</p>
+        <a href="#restaurants" class="btn">Order Now</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600" alt="Delicious plates of food">
+    </section>
+
+    <!-- Search form -->
+    <form class="search" action="#">
+      <label for="location" class="hidden">Location</label>
+      <input type="text" id="location" placeholder="Enter your location" required>
+
+      <label for="cat" class="hidden">Category</label>
+      <select id="cat">
+        <option>All Categories</option>
+        <option>Pizza</option>
+        <option>Burgers</option>
+        <option>Sushi</option>
+        <option>Indian</option>
+        <option>Chinese</option>
+        <option>Desserts</option>
+      </select>
+
+      <button type="submit" class="btn">Search</button>
+    </form>
+
+    <!-- ===== CATEGORIES ===== -->
+    <section id="categories">
+      <h2>Browse by Category</h2>
+      <ul class="category-list">
+        <li>🍕<br>Pizza</li>
+        <li>🍔<br>Burgers</li>
+        <li>🍣<br>Sushi</li>
+        <li>🍛<br>Indian</li>
+        <li>🍜<br>Chinese</li>
+        <li>🧁<br>Desserts</li>
+      </ul>
+    </section>
+
+    <!-- ===== FEATURED RESTAURANTS ===== -->
+    <section id="restaurants">
+      <h2>Featured Restaurants</h2>
+      <div class="restaurant-grid">
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400" alt="Inside Pizza Palace restaurant">
+          <h3>Pizza Palace</h3>
+          <p>Pizza, Italian</p>
+          <p class="star">★ 4.8</p>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="Burger from Burger Hub">
+          <h3>Burger Hub</h3>
+          <p>Burgers, Fast Food</p>
+          <p class="star">★ 4.6</p>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=400" alt="Sushi platter from Sushi World">
+          <h3>Sushi World</h3>
+          <p>Sushi, Japanese</p>
+          <p class="star">★ 4.7</p>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400" alt="Indian curry from Spice Route">
+          <h3>Spice Route</h3>
+          <p>Indian, Curry</p>
+          <p class="star">★ 4.5</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== PROMO OFFERS ===== -->
+    <section id="offers" class="offers">
+      <h2>Promo Offers</h2>
+      <ul class="offer-list">
+        <li>🎉 Get 30% OFF on your first order!</li>
+        <li>🚚 Free delivery on orders above $20</li>
+        <li>🍔 Buy 1 Get 1 Free on Burgers every Friday</li>
+      </ul>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section id="testimonials">
+      <h2>What Our Customers Say</h2>
+      <div class="review-grid">
+
+        <article class="review">
+          <div class="avatar">S</div>
+          <p class="star">★★★★★</p>
+          <p>"Foodie makes ordering food so easy and quick! The delivery is always on time and the food is hot."</p>
+          <h3>Sarah M.</h3>
+        </article>
+
+        <article class="review">
+          <div class="avatar">J</div>
+          <p class="star">★★★★★</p>
+          <p>"Great selection of restaurants and amazing offers. Highly recommend to all food lovers!"</p>
+          <h3>James L.</h3>
+        </article>
+
+        <article class="review">
+          <div class="avatar">P</div>
+          <p class="star">★★★★★</p>
+          <p>"The app is super user-friendly and the customer support is fantastic. Love Foodie!"</p>
+          <h3>Priya S.</h3>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== SIGN UP FORM ===== -->
+    <section id="app" class="signup">
+      <h2>Join Foodie Today</h2>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="msg">Favourite food</label>
+        <textarea id="msg" rows="3" placeholder="What do you like to eat?"></textarea>
+
+        <button type="submit" class="btn">Sign Up</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-box">
+      <div>
+        <h3>Foodie</h3>
+        <p>Delicious food, delivered to you.</p>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <p><a href="mailto:hello@foodie.com">hello@foodie.com</a></p>
+        <p><a href="tel:+911234567890">+91 12345 67890</a></p>
+      </div>
+
+      <div>
+        <h3>Follow Us</h3>
+        <!-- Simple SVG social icons -->
+        <a href="#" aria-label="Facebook">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M13.5 22v-8h2.7l.5-3.2h-3.2V8.7c0-.9.4-1.7 1.8-1.7h1.5V4.2S15.5 4 14.3 4C11.8 4 10.2 5.5 10.2 8.2v2.6H7.5V14h2.7v8z"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>
+        </a>
+      </div>
+    </div>
+    <p class="copy">© 2026 Foodie. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
